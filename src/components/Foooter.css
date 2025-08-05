@@ -1,0 +1,36 @@
+footer {
+  background: linear-gradient(to right, #0f172a, #1e3a8a);
+  color: #f8fafc;
+  padding: 40px 0 20px;
+  text-align: center;
+  box-shadow: inset 0 2px 8px rgba(0, 0, 0, 0.4);
+}
+
+/* Contact section */
+.footer-contact {
+  margin-bottom: 20px;
+}
+
+.footer-contact h3 {
+  color: #60a5fa;
+  margin-bottom: 10px;
+  font-size: 1.3rem;
+}
+
+.footer-contact p {
+  color: #cbd5e1;
+  margin: 6px 0;
+  font-size: 0.95rem;
+}
+
+/* Bottom copyright */
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 15px;
+}
+
+.footer-bottom p {
+  color: #94a3b8;
+  font-size: 0.9rem;
+  margin: 0;
+}

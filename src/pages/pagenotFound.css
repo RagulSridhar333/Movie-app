@@ -1,0 +1,24 @@
+
+.block img{
+    height: 500px;
+    width: 100%;
+    object-fit: contain;
+}
+.btn{
+    text-align: center;
+    margin: 10px;
+}
+.btn a {
+  text-decoration: none;   /* removes the underline */
+  color: white;            /* change as needed */
+  background-color: #007bff;
+  padding: 10px 16px;
+  border-radius: 6px;
+  display: inline-block;
+  transition: background-color 0.3s ease;
+}
+
+.btn a:hover {
+  background-color: #0056b3;
+  text-decoration: none;   /* keeps underline removed on hover */
+}

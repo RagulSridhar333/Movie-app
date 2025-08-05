@@ -1,0 +1,98 @@
+section {
+  display: flex;
+  flex-direction: row;
+  max-width: 960px;
+  margin: 40px auto;
+  background-color: #f5faff;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(21, 101, 192, 0.2);
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.movie-card:hover {
+  transform: translateY(-5px);
+}
+
+.poster {
+  width: 300px;
+  height: 100%;
+  object-fit: cover;
+  border-right: 1px solid #d0e2ff;
+}
+
+.details {
+  padding: 30px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  background-color: #eaf4ff;
+}
+
+.title {
+  font-size: 30px;
+  font-weight: 700;
+  color: #0d47a1;
+  margin-bottom: 12px;
+}
+
+.release-date,
+.rating {
+  font-size: 16px;
+  color: #3949ab;
+  margin: 8px 0;
+  font-weight: 500;
+}
+
+.genres {
+  margin: 16px 0;
+}
+
+.genre {
+  display: inline-block;
+  background: #bbdefb;
+  color: #0d47a1;
+  padding: 6px 14px;
+  margin-right: 10px;
+  margin-bottom: 8px;
+  border-radius: 50px;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background-color 0.3s ease;
+}
+
+.genre:hover {
+  background-color: #90caf9;
+}
+
+.overview {
+  margin-top: 20px;
+  font-size: 15px;
+  color: #263238;
+  line-height: 1.6;
+}
+.runtime,
+.budget,
+.tagline{
+  font-size: 15px;
+  color: #1a237e;
+  margin: 8px 0;
+  font-weight: 500;
+}
+.imdb-link {
+  display: inline-block;
+  margin-top: 16px;
+  padding: 10px 18px;
+  background-color: #1e88e5;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+  width: 150px;
+}
+
+ .imdb-link:hover {
+  background-color: #1565c0;
+}
